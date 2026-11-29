@@ -1,4 +1,4 @@
-name: Retail Pipeline CLI
+name: Retail Sales Pipeline CLI
 
 on:
   push:
