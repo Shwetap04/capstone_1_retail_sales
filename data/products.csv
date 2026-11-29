@@ -1,0 +1,601 @@
+product_id,product_name,category,unit_price,supplier_id
+P001,Product 1,Clothing,4999.91,S033
+P002,Product 2,Grocery,506.72,S050
+P003,Product 3,Clothing,3442.42,S035
+P004,Product 4,Personal Care,3896.34,S041
+P005,Product 5,Grocery,1327.05,S002
+P006,Product 6,Clothing,1311.4,S037
+P007,Product 7,Electronics,3000.93,S016
+P008,Product 8,Grocery,3170.85,S007
+P009,Product 9,Clothing,3616.6,S014
+P010,Product 10,Home,2922.46,S042
+P011,Product 11,Home,913.61,S041
+P012,Product 12,Grocery,4624.51,S016
+P013,Product 13,Grocery,874.73,S010
+P014,Product 14,Clothing,2847.93,S021
+P015,Product 15,Electronics,4604.01,S017
+P016,Product 16,Electronics,4569.2,S024
+P017,Product 17,Clothing,881.14,S040
+P018,Product 18,Home,1231.08,S017
+P019,Product 19,Clothing,3029.16,S009
+P020,Product 20,Personal Care,1718.96,S006
+P021,Product 21,Grocery,3667.87,S035
+P022,Product 22,Clothing,2635.9,S010
+P023,Product 23,Clothing,1367.15,S011
+P024,Product 24,Home,2084.64,S041
+P025,Product 25,Clothing,3471.0,S005
+P026,Product 26,Personal Care,3936.45,S033
+P027,Product 27,Personal Care,1879.33,S001
+P028,Product 28,Home,569.68,S048
+P029,Product 29,Electronics,1798.72,S036
+P030,Product 30,Electronics,3170.83,S042
+P031,Product 31,Clothing,3811.17,S034
+P032,Product 32,Clothing,4404.31,S021
+P033,Product 33,Grocery,4811.61,S050
+P034,Product 34,Electronics,2670.35,S040
+P035,Product 35,Personal Care,4407.03,S005
+P036,Product 36,Clothing,1347.29,S029
+P037,Product 37,Personal Care,2820.28,S028
+P038,Product 38,Electronics,2719.96,S015
+P039,Product 39,Personal Care,3855.04,S023
+P040,Product 40,Personal Care,3876.96,S049
+P041,Product 41,Electronics,1462.45,S005
+P042,Product 42,Home,4435.01,S047
+P043,Product 43,Personal Care,4462.89,S036
+P044,Product 44,Home,4743.8,S006
+P045,Product 45,Personal Care,2315.34,S016
+P046,Product 46,Grocery,4937.7,S042
+P047,Product 47,Grocery,3935.31,S036
+P048,Product 48,Grocery,3283.28,S004
+P049,Product 49,Electronics,2189.68,S008
+P050,Product 50,Home,4220.03,S047
+P051,Product 51,Personal Care,3832.48,S008
+P052,Product 52,Clothing,2948.51,S032
+P053,Product 53,Clothing,4985.87,S050
+P054,Product 54,Personal Care,1284.83,S009
+P055,Product 55,Clothing,3226.68,S003
+P056,Product 56,Clothing,1639.58,S041
+P057,Product 57,Grocery,2316.32,S048
+P058,Product 58,Electronics,1727.79,S026
+P059,Product 59,Home,1706.05,S012
+P060,Product 60,Home,1915.29,S003
+P061,Product 61,Clothing,330.56,S046
+P062,Product 62,Home,247.31,S040
+P063,Product 63,Home,3638.37,S045
+P064,Product 64,Grocery,1589.0,S040
+P065,Product 65,Personal Care,155.01,S022
+P066,Product 66,Home,453.33,S025
+P067,Product 67,Electronics,1019.45,S020
+P068,Product 68,Electronics,288.65,S037
+P069,Product 69,Personal Care,4733.43,S006
+P070,Product 70,Electronics,2863.39,S003
+P071,Product 71,Grocery,2000.42,S049
+P072,Product 72,Grocery,2686.93,S016
+P073,Product 73,Electronics,608.46,S002
+P074,Product 74,Home,3524.14,S034
+P075,Product 75,Clothing,4849.47,S020
+P076,Product 76,Home,696.75,S012
+P077,Product 77,Electronics,805.37,S022
+P078,Product 78,Electronics,3161.88,S023
+P079,Product 79,Clothing,802.05,S031
+P080,Product 80,Home,673.96,S047
+P081,Product 81,Clothing,3368.89,S045
+P082,Product 82,Home,3112.35,S042
+P083,Product 83,Grocery,1127.8,S025
+P084,Product 84,Clothing,4124.74,S028
+P085,Product 85,Clothing,570.99,S007
+P086,Product 86,Grocery,1696.25,S029
+P087,Product 87,Electronics,3707.39,S034
+P088,Product 88,Electronics,3088.81,S045
+P089,Product 89,Clothing,3020.35,S003
+P090,Product 90,Grocery,3447.06,S044
+P091,Product 91,Electronics,3249.99,S026
+P092,Product 92,Personal Care,4377.64,S005
+P093,Product 93,Grocery,2865.4,S050
+P094,Product 94,Personal Care,2036.36,S024
+P095,Product 95,Clothing,3842.14,S021
+P096,Product 96,Grocery,1333.24,S010
+P097,Product 97,Clothing,3809.98,S004
+P098,Product 98,Clothing,1435.92,S005
+P099,Product 99,Electronics,2427.88,S014
+P100,Product 100,Electronics,3709.01,S015
+P101,Product 101,Home,3156.91,S024
+P102,Product 102,Grocery,474.16,S031
+P103,Product 103,Personal Care,2260.47,S050
+P104,Product 104,Electronics,4068.69,S040
+P105,Product 105,Electronics,4983.99,S025
+P106,Product 106,Grocery,2360.65,S046
+P107,Product 107,Personal Care,475.33,S028
+P108,Product 108,Electronics,1862.62,S022
+P109,Product 109,Personal Care,2475.12,S011
+P110,Product 110,Electronics,413.47,S022
+P111,Product 111,Grocery,4328.08,S003
+P112,Product 112,Clothing,2717.02,S008
+P113,Product 113,Clothing,2109.77,S048
+P114,Product 114,Clothing,2016.06,S010
+P115,Product 115,Personal Care,190.13,S029
+P116,Product 116,Clothing,2618.43,S006
+P117,Product 117,Home,2404.1,S031
+P118,Product 118,Electronics,1762.13,S049
+P119,Product 119,Grocery,3310.45,S023
+P120,Product 120,Clothing,2084.61,S007
+P121,Product 121,Clothing,2880.23,S002
+P122,Product 122,Clothing,4430.96,S038
+P123,Product 123,Home,1851.24,S006
+P124,Product 124,Personal Care,2019.72,S016
+P125,Product 125,Grocery,4336.22,S043
+P126,Product 126,Grocery,1822.56,S027
+P127,Product 127,Electronics,2224.85,S044
+P128,Product 128,Clothing,4014.02,S044
+P129,Product 129,Grocery,2979.74,S034
+P130,Product 130,Grocery,4672.73,S047
+P131,Product 131,Clothing,2379.78,S002
+P132,Product 132,Electronics,2421.18,S013
+P133,Product 133,Personal Care,262.5,S014
+P134,Product 134,Clothing,1026.65,S046
+P135,Product 135,Personal Care,2723.0,S032
+P136,Product 136,Home,976.2,S013
+P137,Product 137,Clothing,2295.24,S011
+P138,Product 138,Personal Care,1452.42,S041
+P139,Product 139,Personal Care,153.03,S043
+P140,Product 140,Clothing,2401.79,S001
+P141,Product 141,Personal Care,3249.04,S019
+P142,Product 142,Electronics,1724.26,S027
+P143,Product 143,Electronics,3893.81,S012
+P144,Product 144,Home,772.97,S037
+P145,Product 145,Home,501.89,S038
+P146,Product 146,Electronics,4677.47,S042
+P147,Product 147,Home,4612.2,S040
+P148,Product 148,Clothing,2062.39,S043
+P149,Product 149,Clothing,2128.66,S019
+P150,Product 150,Personal Care,4262.63,S015
+P151,Product 151,Grocery,2676.08,S016
+P152,Product 152,Clothing,629.71,S043
+P153,Product 153,Electronics,618.62,S033
+P154,Product 154,Clothing,699.1,S017
+P155,Product 155,Grocery,3914.79,S037
+P156,Product 156,Grocery,3029.39,S012
+P157,Product 157,Home,1533.84,S014
+P158,Product 158,Grocery,852.26,S001
+P159,Product 159,Clothing,661.14,S049
+P160,Product 160,Personal Care,3719.87,S012
+P161,Product 161,Personal Care,4435.02,S038
+P162,Product 162,Grocery,2678.84,S006
+P163,Product 163,Personal Care,3874.91,S002
+P164,Product 164,Electronics,1451.49,S034
+P165,Product 165,Grocery,2949.04,S005
+P166,Product 166,Clothing,2218.29,S008
+P167,Product 167,Clothing,484.09,S017
+P168,Product 168,Electronics,2462.47,S030
+P169,Product 169,Clothing,4241.59,S001
+P170,Product 170,Grocery,306.32,S007
+P171,Product 171,Electronics,2411.67,S017
+P172,Product 172,Grocery,4372.65,S036
+P173,Product 173,Personal Care,3960.86,S005
+P174,Product 174,Clothing,2492.58,S015
+P175,Product 175,Clothing,898.16,S010
+P176,Product 176,Clothing,4250.2,S016
+P177,Product 177,Personal Care,808.02,S013
+P178,Product 178,Home,1420.26,S033
+P179,Product 179,Home,665.16,S004
+P180,Product 180,Electronics,2322.1,S047
+P181,Product 181,Electronics,3164.53,S013
+P182,Product 182,Personal Care,4144.24,S050
+P183,Product 183,Personal Care,2333.62,S037
+P184,Product 184,Electronics,4855.07,S018
+P185,Product 185,Electronics,2999.49,S016
+P186,Product 186,Electronics,3041.83,S048
+P187,Product 187,Home,917.68,S050
+P188,Product 188,Personal Care,991.07,S031
+P189,Product 189,Personal Care,2904.3,S003
+P190,Product 190,Personal Care,3618.35,S046
+P191,Product 191,Electronics,1063.3,S024
+P192,Product 192,Electronics,2445.89,S002
+P193,Product 193,Personal Care,1813.19,S041
+P194,Product 194,Electronics,2221.88,S002
+P195,Product 195,Electronics,1149.55,S019
+P196,Product 196,Personal Care,746.58,S004
+P197,Product 197,Clothing,1636.48,S022
+P198,Product 198,Grocery,4351.14,S041
+P199,Product 199,Personal Care,4035.87,S007
+P200,Product 200,Electronics,553.19,S007
+P201,Product 201,Electronics,484.65,S048
+P202,Product 202,Clothing,2490.11,S009
+P203,Product 203,Electronics,1423.04,S006
+P204,Product 204,Personal Care,4125.96,S030
+P205,Product 205,Home,2456.6,S014
+P206,Product 206,Clothing,4270.9,S048
+P207,Product 207,Electronics,585.58,S009
+P208,Product 208,Clothing,4851.88,S029
+P209,Product 209,Electronics,3847.15,S047
+P210,Product 210,Personal Care,3672.79,S037
+P211,Product 211,Home,4704.07,S002
+P212,Product 212,Grocery,2378.0,S010
+P213,Product 213,Clothing,787.0,S007
+P214,Product 214,Home,2509.66,S046
+P215,Product 215,Clothing,4085.36,S011
+P216,Product 216,Grocery,4304.74,S003
+P217,Product 217,Grocery,2468.3,S020
+P218,Product 218,Home,3674.9,S015
+P219,Product 219,Clothing,1272.42,S009
+P220,Product 220,Clothing,1191.21,S023
+P221,Product 221,Electronics,2951.98,S046
+P222,Product 222,Electronics,2137.67,S012
+P223,Product 223,Clothing,847.21,S050
+P224,Product 224,Clothing,3818.74,S034
+P225,Product 225,Clothing,2684.13,S020
+P226,Product 226,Personal Care,2625.94,S034
+P227,Product 227,Grocery,987.08,S018
+P228,Product 228,Clothing,1243.65,S011
+P229,Product 229,Electronics,3478.9,S012
+P230,Product 230,Grocery,4266.92,S001
+P231,Product 231,Clothing,927.2,S033
+P232,Product 232,Grocery,4071.11,S004
+P233,Product 233,Electronics,3951.07,S010
+P234,Product 234,Home,4083.81,S001
+P235,Product 235,Electronics,2929.63,S004
+P236,Product 236,Home,1791.62,S046
+P237,Product 237,Electronics,3866.55,S002
+P238,Product 238,Clothing,2425.73,S032
+P239,Product 239,Personal Care,1148.23,S017
+P240,Product 240,Electronics,2041.81,S007
+P241,Product 241,Clothing,2315.7,S015
+P242,Product 242,Home,2551.46,S005
+P243,Product 243,Electronics,4492.94,S016
+P244,Product 244,Electronics,2085.27,S041
+P245,Product 245,Home,1459.81,S032
+P246,Product 246,Grocery,4813.62,S041
+P247,Product 247,Electronics,1247.64,S035
+P248,Product 248,Clothing,105.03,S047
+P249,Product 249,Electronics,4256.61,S006
+P250,Product 250,Clothing,4774.51,S008
+P251,Product 251,Home,3426.55,S021
+P252,Product 252,Personal Care,2067.87,S027
+P253,Product 253,Home,2741.59,S040
+P254,Product 254,Clothing,4168.41,S007
+P255,Product 255,Home,4432.43,S006
+P256,Product 256,Electronics,557.5,S040
+P257,Product 257,Clothing,4346.58,S028
+P258,Product 258,Personal Care,3105.88,S021
+P259,Product 259,Grocery,209.78,S012
+P260,Product 260,Electronics,587.0,S035
+P261,Product 261,Electronics,275.39,S041
+P262,Product 262,Personal Care,4745.36,S002
+P263,Product 263,Electronics,2161.26,S003
+P264,Product 264,Electronics,3592.3,S039
+P265,Product 265,Personal Care,58.5,S045
+P266,Product 266,Personal Care,3976.2,S012
+P267,Product 267,Grocery,2436.08,S036
+P268,Product 268,Personal Care,4621.83,S043
+P269,Product 269,Home,2628.44,S006
+P270,Product 270,Personal Care,3954.56,S010
+P271,Product 271,Grocery,3165.86,S007
+P272,Product 272,Grocery,2626.67,S040
+P273,Product 273,Electronics,4743.81,S039
+P274,Product 274,Personal Care,2503.22,S007
+P275,Product 275,Clothing,4467.32,S009
+P276,Product 276,Home,228.58,S034
+P277,Product 277,Electronics,3304.22,S045
+P278,Product 278,Electronics,4562.72,S039
+P279,Product 279,Personal Care,4501.41,S009
+P280,Product 280,Clothing,2451.02,S020
+P281,Product 281,Home,2386.88,S004
+P282,Product 282,Home,4062.04,S013
+P283,Product 283,Grocery,1708.33,S029
+P284,Product 284,Personal Care,4688.95,S018
+P285,Product 285,Personal Care,1290.89,S031
+P286,Product 286,Home,418.27,S015
+P287,Product 287,Clothing,3871.02,S029
+P288,Product 288,Clothing,2053.39,S032
+P289,Product 289,Electronics,1811.1,S010
+P290,Product 290,Home,1638.5,S003
+P291,Product 291,Electronics,4903.19,S017
+P292,Product 292,Grocery,2879.8,S003
+P293,Product 293,Grocery,4959.98,S008
+P294,Product 294,Clothing,1750.73,S015
+P295,Product 295,Personal Care,2099.15,S017
+P296,Product 296,Home,1098.23,S014
+P297,Product 297,Personal Care,2180.3,S003
+P298,Product 298,Home,356.93,S009
+P299,Product 299,Personal Care,52.76,S045
+P300,Product 300,Home,2292.71,S036
+P301,Product 301,Personal Care,3742.82,S023
+P302,Product 302,Clothing,2213.47,S002
+P303,Product 303,Grocery,2614.13,S018
+P304,Product 304,Electronics,2255.8,S047
+P305,Product 305,Personal Care,2657.68,S041
+P306,Product 306,Home,3889.24,S038
+P307,Product 307,Grocery,4028.74,S013
+P308,Product 308,Grocery,4198.39,S021
+P309,Product 309,Home,1101.53,S002
+P310,Product 310,Personal Care,2316.33,S043
+P311,Product 311,Home,4163.48,S006
+P312,Product 312,Personal Care,4712.3,S031
+P313,Product 313,Grocery,2737.77,S015
+P314,Product 314,Personal Care,2490.35,S029
+P315,Product 315,Grocery,3834.74,S042
+P316,Product 316,Personal Care,4958.89,S016
+P317,Product 317,Personal Care,2158.36,S001
+P318,Product 318,Clothing,867.24,S034
+P319,Product 319,Clothing,4179.82,S027
+P320,Product 320,Clothing,3566.6,S007
+P321,Product 321,Clothing,768.13,S003
+P322,Product 322,Personal Care,1651.37,S027
+P323,Product 323,Electronics,2788.46,S031
+P324,Product 324,Electronics,3670.75,S006
+P325,Product 325,Personal Care,3914.2,S030
+P326,Product 326,Personal Care,820.87,S023
+P327,Product 327,Clothing,1122.92,S007
+P328,Product 328,Electronics,3733.41,S031
+P329,Product 329,Personal Care,624.76,S033
+P330,Product 330,Personal Care,2515.89,S008
+P331,Product 331,Electronics,2752.66,S034
+P332,Product 332,Clothing,1729.81,S012
+P333,Product 333,Clothing,3991.86,S030
+P334,Product 334,Personal Care,324.31,S041
+P335,Product 335,Home,3898.35,S047
+P336,Product 336,Clothing,3247.86,S013
+P337,Product 337,Personal Care,2560.73,S017
+P338,Product 338,Home,4368.24,S005
+P339,Product 339,Clothing,1051.12,S049
+P340,Product 340,Personal Care,4013.83,S017
+P341,Product 341,Clothing,979.48,S041
+P342,Product 342,Clothing,4952.71,S047
+P343,Product 343,Electronics,212.19,S024
+P344,Product 344,Electronics,2788.33,S035
+P345,Product 345,Electronics,881.68,S024
+P346,Product 346,Grocery,2069.48,S029
+P347,Product 347,Home,782.34,S013
+P348,Product 348,Clothing,1009.44,S043
+P349,Product 349,Personal Care,351.85,S007
+P350,Product 350,Home,89.62,S034
+P351,Product 351,Grocery,3610.56,S046
+P352,Product 352,Home,2294.63,S041
+P353,Product 353,Grocery,275.68,S038
+P354,Product 354,Grocery,4697.9,S033
+P355,Product 355,Home,3344.77,S048
+P356,Product 356,Grocery,1358.15,S044
+P357,Product 357,Clothing,2221.54,S014
+P358,Product 358,Personal Care,2471.87,S032
+P359,Product 359,Electronics,2871.14,S022
+P360,Product 360,Home,4294.38,S014
+P361,Product 361,Electronics,2970.01,S041
+P362,Product 362,Grocery,4894.69,S003
+P363,Product 363,Grocery,3647.7,S007
+P364,Product 364,Grocery,4943.16,S006
+P365,Product 365,Grocery,2776.21,S011
+P366,Product 366,Grocery,3408.32,S026
+P367,Product 367,Personal Care,3702.6,S048
+P368,Product 368,Personal Care,3786.0,S049
+P369,Product 369,Electronics,170.93,S046
+P370,Product 370,Home,681.0,S038
+P371,Product 371,Electronics,1177.23,S023
+P372,Product 372,Home,1393.9,S039
+P373,Product 373,Electronics,4531.57,S014
+P374,Product 374,Home,3626.89,S034
+P375,Product 375,Electronics,759.24,S001
+P376,Product 376,Personal Care,2160.46,S046
+P377,Product 377,Personal Care,1253.45,S049
+P378,Product 378,Electronics,4157.83,S037
+P379,Product 379,Grocery,4593.1,S009
+P380,Product 380,Electronics,863.24,S013
+P381,Product 381,Electronics,2112.03,S037
+P382,Product 382,Clothing,4766.54,S025
+P383,Product 383,Clothing,3302.59,S028
+P384,Product 384,Personal Care,4347.08,S021
+P385,Product 385,Grocery,1820.58,S042
+P386,Product 386,Clothing,1088.03,S009
+P387,Product 387,Grocery,3471.95,S023
+P388,Product 388,Clothing,730.26,S012
+P389,Product 389,Home,4207.51,S035
+P390,Product 390,Personal Care,3786.44,S015
+P391,Product 391,Clothing,1559.29,S015
+P392,Product 392,Grocery,2518.62,S009
+P393,Product 393,Personal Care,4006.01,S044
+P394,Product 394,Clothing,4677.81,S011
+P395,Product 395,Clothing,1793.19,S044
+P396,Product 396,Home,3960.46,S046
+P397,Product 397,Electronics,1012.61,S049
+P398,Product 398,Personal Care,4522.52,S018
+P399,Product 399,Grocery,3446.94,S033
+P400,Product 400,Grocery,806.06,S042
+P401,Product 401,Personal Care,3712.15,S004
+P402,Product 402,Clothing,3634.09,S004
+P403,Product 403,Personal Care,3724.37,S011
+P404,Product 404,Personal Care,1757.14,S050
+P405,Product 405,Personal Care,3712.01,S005
+P406,Product 406,Home,4141.52,S039
+P407,Product 407,Home,1768.29,S042
+P408,Product 408,Home,1079.39,S046
+P409,Product 409,Home,4445.01,S027
+P410,Product 410,Electronics,3122.44,S027
+P411,Product 411,Personal Care,2328.92,S038
+P412,Product 412,Grocery,4404.73,S032
+P413,Product 413,Clothing,723.23,S040
+P414,Product 414,Electronics,4062.39,S019
+P415,Product 415,Home,2479.57,S047
+P416,Product 416,Electronics,260.5,S022
+P417,Product 417,Electronics,4864.43,S013
+P418,Product 418,Personal Care,3901.43,S038
+P419,Product 419,Clothing,1113.04,S032
+P420,Product 420,Home,4622.29,S003
+P421,Product 421,Personal Care,4679.96,S009
+P422,Product 422,Personal Care,4012.3,S002
+P423,Product 423,Electronics,679.49,S029
+P424,Product 424,Grocery,972.59,S044
+P425,Product 425,Personal Care,3782.46,S017
+P426,Product 426,Electronics,4573.34,S006
+P427,Product 427,Home,1114.34,S043
+P428,Product 428,Home,2331.1,S037
+P429,Product 429,Clothing,816.23,S028
+P430,Product 430,Grocery,2416.14,S010
+P431,Product 431,Clothing,3230.52,S034
+P432,Product 432,Grocery,141.85,S019
+P433,Product 433,Electronics,3232.49,S013
+P434,Product 434,Electronics,3216.76,S015
+P435,Product 435,Clothing,2302.29,S004
+P436,Product 436,Grocery,4482.24,S025
+P437,Product 437,Personal Care,717.35,S038
+P438,Product 438,Grocery,303.99,S042
+P439,Product 439,Personal Care,2504.36,S037
+P440,Product 440,Electronics,2688.52,S044
+P441,Product 441,Clothing,1370.11,S049
+P442,Product 442,Personal Care,4810.06,S012
+P443,Product 443,Home,1305.95,S022
+P444,Product 444,Grocery,1387.3,S017
+P445,Product 445,Home,4064.38,S035
+P446,Product 446,Clothing,4617.98,S042
+P447,Product 447,Personal Care,2703.89,S045
+P448,Product 448,Clothing,144.32,S005
+P449,Product 449,Personal Care,1809.4,S026
+P450,Product 450,Clothing,1158.5,S006
+P451,Product 451,Grocery,2579.54,S017
+P452,Product 452,Clothing,3428.73,S024
+P453,Product 453,Personal Care,1992.56,S031
+P454,Product 454,Grocery,2709.93,S040
+P455,Product 455,Electronics,3811.31,S050
+P456,Product 456,Grocery,1268.43,S017
+P457,Product 457,Personal Care,1020.04,S028
+P458,Product 458,Clothing,4037.89,S004
+P459,Product 459,Home,233.27,S006
+P460,Product 460,Personal Care,795.45,S049
+P461,Product 461,Personal Care,111.17,S047
+P462,Product 462,Clothing,2799.15,S047
+P463,Product 463,Personal Care,3020.42,S014
+P464,Product 464,Clothing,2678.6,S033
+P465,Product 465,Personal Care,2100.63,S012
+P466,Product 466,Personal Care,2668.69,S035
+P467,Product 467,Electronics,1009.99,S025
+P468,Product 468,Home,4139.9,S047
+P469,Product 469,Home,4904.83,S019
+P470,Product 470,Home,2726.08,S033
+P471,Product 471,Grocery,1903.06,S033
+P472,Product 472,Clothing,3969.32,S040
+P473,Product 473,Grocery,1005.71,S003
+P474,Product 474,Personal Care,1637.83,S024
+P475,Product 475,Personal Care,4702.9,S023
+P476,Product 476,Clothing,972.16,S012
+P477,Product 477,Grocery,604.97,S041
+P478,Product 478,Home,2754.45,S042
+P479,Product 479,Clothing,2957.72,S005
+P480,Product 480,Home,3005.89,S035
+P481,Product 481,Grocery,864.17,S044
+P482,Product 482,Clothing,3619.67,S015
+P483,Product 483,Electronics,1249.29,S032
+P484,Product 484,Personal Care,4743.11,S032
+P485,Product 485,Electronics,1178.39,S001
+P486,Product 486,Personal Care,135.69,S041
+P487,Product 487,Personal Care,2860.83,S038
+P488,Product 488,Clothing,1054.1,S014
+P489,Product 489,Grocery,3161.44,S016
+P490,Product 490,Electronics,1184.61,S039
+P491,Product 491,Grocery,2169.02,S041
+P492,Product 492,Home,938.6,S004
+P493,Product 493,Home,2172.62,S018
+P494,Product 494,Electronics,725.78,S032
+P495,Product 495,Home,1722.97,S007
+P496,Product 496,Clothing,1034.71,S050
+P497,Product 497,Personal Care,4089.7,S011
+P498,Product 498,Grocery,3660.3,S044
+P499,Product 499,Grocery,875.76,S004
+P500,Product 500,Personal Care,460.38,S044
+P501,Product 501,Electronics,177.44,S003
+P502,Product 502,Personal Care,1172.03,S035
+P503,Product 503,Personal Care,2426.88,S019
+P504,Product 504,Grocery,2029.42,S024
+P505,Product 505,Clothing,4858.92,S006
+P506,Product 506,Home,3971.62,S034
+P507,Product 507,Grocery,437.02,S032
+P508,Product 508,Personal Care,836.72,S017
+P509,Product 509,Grocery,181.67,S024
+P510,Product 510,Grocery,734.22,S028
+P511,Product 511,Clothing,2670.61,S035
+P512,Product 512,Electronics,429.85,S027
+P513,Product 513,Home,346.35,S003
+P514,Product 514,Electronics,634.9,S028
+P515,Product 515,Electronics,3363.6,S018
+P516,Product 516,Personal Care,145.82,S021
+P517,Product 517,Grocery,4849.65,S019
+P518,Product 518,Clothing,1934.89,S018
+P519,Product 519,Grocery,1716.11,S012
+P520,Product 520,Grocery,2400.32,S017
+P521,Product 521,Electronics,2613.42,S036
+P522,Product 522,Electronics,2129.07,S012
+P523,Product 523,Clothing,2457.31,S038
+P524,Product 524,Clothing,1731.68,S022
+P525,Product 525,Grocery,1643.94,S031
+P526,Product 526,Grocery,185.21,S006
+P527,Product 527,Grocery,3375.41,S011
+P528,Product 528,Home,3105.5,S046
+P529,Product 529,Personal Care,3360.66,S042
+P530,Product 530,Grocery,4708.22,S004
+P531,Product 531,Grocery,2391.77,S046
+P532,Product 532,Home,4414.76,S042
+P533,Product 533,Home,2247.52,S007
+P534,Product 534,Home,2414.19,S013
+P535,Product 535,Grocery,3183.11,S009
+P536,Product 536,Personal Care,1118.71,S043
+P537,Product 537,Home,1125.91,S043
+P538,Product 538,Grocery,2573.67,S037
+P539,Product 539,Grocery,389.62,S013
+P540,Product 540,Home,1221.46,S047
+P541,Product 541,Home,3977.39,S043
+P542,Product 542,Home,2345.48,S044
+P543,Product 543,Clothing,181.78,S018
+P544,Product 544,Clothing,350.67,S036
+P545,Product 545,Home,4601.6,S034
+P546,Product 546,Grocery,4785.76,S008
+P547,Product 547,Electronics,3223.46,S030
+P548,Product 548,Grocery,965.48,S028
+P549,Product 549,Personal Care,1872.03,S030
+P550,Product 550,Home,1562.06,S017
+P551,Product 551,Home,3936.52,S034
+P552,Product 552,Clothing,2708.59,S045
+P553,Product 553,Personal Care,3909.3,S031
+P554,Product 554,Personal Care,1834.53,S044
+P555,Product 555,Home,4354.08,S039
+P556,Product 556,Personal Care,2174.35,S016
+P557,Product 557,Home,2116.0,S037
+P558,Product 558,Home,2471.04,S034
+P559,Product 559,Electronics,2979.44,S048
+P560,Product 560,Personal Care,4475.85,S017
+P561,Product 561,Grocery,2315.89,S009
+P562,Product 562,Home,4654.17,S034
+P563,Product 563,Home,1998.66,S032
+P564,Product 564,Grocery,1656.63,S031
+P565,Product 565,Home,1510.48,S037
+P566,Product 566,Grocery,154.7,S026
+P567,Product 567,Clothing,4253.26,S002
+P568,Product 568,Personal Care,442.21,S044
+P569,Product 569,Grocery,1704.94,S014
+P570,Product 570,Electronics,1289.76,S013
+P571,Product 571,Clothing,3734.96,S041
+P572,Product 572,Personal Care,4666.31,S040
+P573,Product 573,Electronics,4092.71,S026
+P574,Product 574,Grocery,1633.99,S035
+P575,Product 575,Grocery,2306.0,S005
+P576,Product 576,Grocery,1272.83,S015
+P577,Product 577,Personal Care,4623.7,S013
+P578,Product 578,Home,637.79,S022
+P579,Product 579,Clothing,4762.17,S018
+P580,Product 580,Personal Care,4077.6,S004
+P581,Product 581,Personal Care,3572.31,S035
+P582,Product 582,Personal Care,3881.27,S030
+P583,Product 583,Grocery,1729.77,S019
+P584,Product 584,Grocery,1514.64,S045
+P585,Product 585,Home,1938.03,S019
+P586,Product 586,Electronics,948.99,S006
+P587,Product 587,Grocery,3744.48,S043
+P588,Product 588,Home,2401.47,S007
+P589,Product 589,Electronics,4434.76,S004
+P590,Product 590,Personal Care,4397.99,S024
+P591,Product 591,Clothing,821.48,S029
+P592,Product 592,Electronics,1133.15,S015
+P593,Product 593,Personal Care,2082.67,S042
+P594,Product 594,Home,638.13,S014
+P595,Product 595,Electronics,3462.7,S049
+P596,Product 596,Grocery,3701.1,S032
+P597,Product 597,Clothing,3620.68,S010
+P598,Product 598,Home,2377.54,S021
+P599,Product 599,Personal Care,4223.92,S004
+P600,Product 600,Grocery,3048.94,S043
