@@ -62,3 +62,17 @@ Retail Sales Analytics Dashboard
 1. Focus marketing efforts on top-performing cities.
 2. Promote highest revenue-generating products.
 3. Improve customer retention through loyalty campaigns.
+
+## AI Features
+
+A Databricks Genie Agent named "Retail Sales Assistant" was created to enable natural language analytics.
+
+Example Questions:
+
+- Which month generated the highest revenue?
+- What are the top-performing products?
+- Which city contributes the most sales?
+- What payment methods are most used?
+- How many repeat customers exist?
+
+This allows business users to interact with the retail analytics platform without writing SQL.
