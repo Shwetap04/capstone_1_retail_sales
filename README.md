@@ -220,12 +220,12 @@ tests/test_quality.py
 
 # Data Quality Checks
 
-- ✅ Null Validation
-- ✅ Duplicate Validation
-- ✅ Quantity Validation
-- ✅ Price Validation
-- ✅ Referential Integrity Validation
-- ✅ Revenue Recalculation
+-  Null Validation
+-  Duplicate Validation
+-  Quantity Validation
+-  Price Validation
+-  Referential Integrity Validation
+-  Revenue Recalculation
 
 ---
 
